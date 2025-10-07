@@ -1,0 +1,80 @@
+Create a fully functional, responsive e-commerce website named “Ship”, inspired by the Boat website design and theme. The website should look professional, modern, and smooth on both mobile and desktop devices.
+
+Website Requirements:
+
+Purpose: Online store for selling headphones and audio accessories.
+
+Tech stack: Use HTML, CSS, and JavaScript (no login system).
+
+Design: Clean, stylish, and professional layout using black, red, and white color theme (similar to Boat). Add hover animations and smooth scrolling.
+
+Responsiveness: All pages and sections must adjust perfectly on mobile, tablet, and desktop screens.
+
+
+Pages (each must be a separate working HTML page):
+
+1. Home Page (index.html)
+
+Large hero banner with catchy tagline (“Feel the Sound. Live the Beat.”).
+
+“Shop Now” button that links to the Products page.
+
+Highlight featured products (3 headphone models) with prices and “Add to Cart” buttons.
+
+Section showing customer reviews and a short about message.
+
+
+
+2. Products Page (products.html)
+
+Grid of headphone products (at least 6 items) with images, names, short descriptions, and prices.
+
+Each “Add to Cart” button should show a popup or small notification saying “Added to Cart”.
+
+Include a “Back to Home” button linking to the homepage.
+
+
+
+3. About Page (about.html)
+
+Describe the Ship brand in a creative tone — mention quality, innovation, and customer trust.
+
+Add an image banner and team message like “We build sound that moves you.”
+
+Include a “Shop Now” button linking to the Products page.
+
+
+
+4. Contact Page (contact.html)
+
+Include a simple working contact form (Name, Email, Message) that shows an alert like “Thanks for reaching out!” on submission.
+
+Add company address, email, and social media icons.
+
+
+
+
+Navbar & Footer
+
+Navbar should appear on all pages with links to Home, Products, About, and Contact.
+
+Footer with copyright text like “© 2025 Ship Audio. All rights reserved.”
+
+
+Chatbot Placeholder
+
+Add a floating button on every page labeled “Chat with Assistant”.
+
+When clicked, it should open a simple empty chat popup or sidebar (I will manually integrate my Rasa chatbot here later).
+
+
+Extra Features
+
+Include smooth animations when scrolling or hovering over buttons/cards.
+
+Add a small loading animation before page loads (optional).
+
+All links, buttons, and navigation should work correctly between pages.
+
+
+Write your own creative text and product names. Make the website visually appealing and ready for publishing.

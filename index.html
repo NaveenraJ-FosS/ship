@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ship Audio - Feel the Sound. Live the Beat.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Ship<span>Audio</span></a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Feel the Sound. Live the Beat.</h1>
+            <p>Premium audio accessories designed for the modern lifestyle</p>
+            <a href="products.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Wave Pro X</h3>
+                    <p class="product-description">Active noise cancellation with 40-hour battery life</p>
+                    <p class="product-price">₹4,999</p>
+                    <button class="btn" onclick="addToCart('Wave Pro X')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Thunder Bass</h3>
+                    <p class="product-description">Deep bass wireless headphones with immersive sound</p>
+                    <p class="product-price">₹3,499</p>
+                    <button class="btn" onclick="addToCart('Thunder Bass')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Echo Lite</h3>
+                    <p class="product-description">Lightweight design with crystal clear audio quality</p>
+                    <p class="product-price">₹2,499</p>
+                    <button class="btn" onclick="addToCart('Echo Lite')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="section" style="background-color: var(--light-gray);">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="review-rating">★★★★★</div>
+                <p class="review-text">"The sound quality is absolutely incredible! Best purchase I've made this year. The noise cancellation works like magic."</p>
+                <p class="review-author">- Priya Sharma</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-rating">★★★★★</div>
+                <p class="review-text">"Comfortable, stylish, and the battery lasts forever. I use them for work calls and music - perfect for both!"</p>
+                <p class="review-author">- Rahul Verma</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-rating">★★★★★</div>
+                <p class="review-text">"Great value for money. The bass is powerful and the build quality feels premium. Highly recommended!"</p>
+                <p class="review-author">- Anjali Reddy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section">
+        <div class="about-container">
+            <div class="about-image">🚢</div>
+            <div class="about-text">
+                <h3>We Build Sound That Moves You</h3>
+                <p>At Ship Audio, we believe music is more than just sound - it's an experience. Our mission is to deliver premium audio products that enhance your daily life with exceptional quality and innovative design.</p>
+                <p>From cutting-edge noise cancellation to deep, powerful bass, every product is crafted with precision and passion. Join thousands of music lovers who've made the switch to Ship Audio.</p>
+                <a href="about.html" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Ship Audio. All rights reserved.</p>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-button" title="Chat with Assistant">💬</button>
+    
+    <!-- Chatbot Popup -->
+    <div class="chatbot-popup">
+        <div class="chatbot-header">
+            <h3>Ship Assistant</h3>
+            <button class="chatbot-close">✕</button>
+        </div>
+        <div class="chatbot-body">
+            <p>Chatbot integration coming soon...</p>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

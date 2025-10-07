@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Ship Audio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Ship<span>Audio</span></a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Hero -->
+    <section class="hero" style="padding: 5rem 5%;">
+        <div class="hero-content">
+            <h1>Our Premium Collection</h1>
+            <p>Discover the perfect audio companion for your lifestyle</p>
+            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+        </div>
+    </section>
+
+    <!-- Products Grid Section -->
+    <section class="section">
+        <h2 class="section-title">All Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Wave Pro X</h3>
+                    <p class="product-description">Active noise cancellation with 40-hour battery life. Perfect for long flights and daily commutes.</p>
+                    <p class="product-price">₹4,999</p>
+                    <button class="btn" onclick="addToCart('Wave Pro X')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Thunder Bass</h3>
+                    <p class="product-description">Deep bass wireless headphones with immersive sound. Feel every beat with precision.</p>
+                    <p class="product-price">₹3,499</p>
+                    <button class="btn" onclick="addToCart('Thunder Bass')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Echo Lite</h3>
+                    <p class="product-description">Lightweight design with crystal clear audio quality. Comfort meets performance.</p>
+                    <p class="product-price">₹2,499</p>
+                    <button class="btn" onclick="addToCart('Echo Lite')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Storm Elite</h3>
+                    <p class="product-description">Premium over-ear headphones with studio-quality sound. For audiophiles who demand perfection.</p>
+                    <p class="product-price">₹6,999</p>
+                    <button class="btn" onclick="addToCart('Storm Elite')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Breeze Sport</h3>
+                    <p class="product-description">Sweat-resistant wireless earbuds designed for athletes. Stay motivated, stay connected.</p>
+                    <p class="product-price">₹1,999</p>
+                    <button class="btn" onclick="addToCart('Breeze Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Pulse Gaming</h3>
+                    <p class="product-description">7.1 surround sound gaming headset with RGB lighting. Dominate the battlefield with precision audio.</p>
+                    <p class="product-price">₹5,499</p>
+                    <button class="btn" onclick="addToCart('Pulse Gaming')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Rhythm Buds</h3>
+                    <p class="product-description">True wireless earbuds with touch controls. Compact design, massive sound.</p>
+                    <p class="product-price">₹2,999</p>
+                    <button class="btn" onclick="addToCart('Rhythm Buds')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Harmony Classic</h3>
+                    <p class="product-description">Vintage-inspired wired headphones with modern sound technology. Timeless design, contemporary performance.</p>
+                    <p class="product-price">₹1,499</p>
+                    <button class="btn" onclick="addToCart('Harmony Classic')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Voyage Premium</h3>
+                    <p class="product-description">Luxury noise-canceling headphones with premium leather cushions. Travel in style and silence.</p>
+                    <p class="product-price">₹8,999</p>
+                    <button class="btn" onclick="addToCart('Voyage Premium')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Ship Audio. All rights reserved.</p>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-button" title="Chat with Assistant">💬</button>
+    
+    <!-- Chatbot Popup -->
+    <div class="chatbot-popup">
+        <div class="chatbot-header">
+            <h3>Ship Assistant</h3>
+            <button class="chatbot-close">✕</button>
+        </div>
+        <div class="chatbot-body">
+            <p>Chatbot integration coming soon...</p>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
